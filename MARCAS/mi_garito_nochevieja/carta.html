@@ -11,7 +11,7 @@
 
 <nav class="navbar navbar-expand-lg navbar-dark">
  <div class="container">
-  <a class="navbar-brand fw-bold" href="index.html">🥂 La Última Copa</a>
+  <a class="navbar-brand fw-bold" href="index.html"> La Última Copa</a>
   <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
   <div class="collapse navbar-collapse" id="menu">
    <ul class="navbar-nav ms-auto">
@@ -27,18 +27,118 @@
 
 <main>
 
-<header class="hero"><div class="container"><h1>Nuestra carta</h1><p class="lead">Algo rico para brindar y compartir.</p></div></header>
+<header class="hero">
+  <div class="container">
+    <h1>Nuestra carta 🇵🇾</h1>
+    <p class="lead">Sabores auténticos del Paraguay para brindar y compartir.</p>
+  </div>
+</header>
+
 <section class="container py-5">
   <div class="row g-4">
-    <div class="col-md-4"><div class="card h-100"><div class="card-body"><h5 class="card-title">🥤 Refrescos</h5><p>Refrescos variados, agua y zumos.</p><strong>Desde 10 €</strong></div></div></div>
-    <div class="col-md-4"><div class="card h-100"><div class="card-body"><h5 class="card-title">🍹 Cócteles</h5><p>Mojito, San Francisco y cócteles sin alcohol.</p><strong>Desde 15 €</strong></div></div></div>
-    <div class="col-md-4"><div class="card h-100"><div class="card-body"><h5 class="card-title">🍟 Para picar</h5><p>Patatas, nachos y pequeños aperitivos.</p><strong>Desde 10 €</strong></div></div></div>
+    
+    <!-- 1. TARJETA DE BEBIDAS TÍPICAS Y REFRESCOS -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <div id="carruselRefrescos" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner rounded-top">
+            <div class="carousel-item active">
+              <img src="img/terere.jpg" class="d-block w-100 object-fit-cover" style="height: 200px;" alt="Tereré tradicional">
+            </div>
+            <div class="carousel-item">
+              <img src="img/mosto.jpg" class="d-block w-100 object-fit-cover" style="height: 200px;" alt="Mosto helado">
+            </div>
+            <div class="carousel-item">
+              <img src="img/pulp.jpg" class="d-block w-100 object-fit-cover" style="height: 200px;" alt="Gaseosas y jugos naturales">
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carruselRefrescos" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carruselRefrescos" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+          </button>
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">🧉 Refrescos y Tereré</h5>
+          <p>Tereré con pohã ñana, mosto helado, Pulp y jugos naturales.</p>
+          <strong>Desde 10 €</strong>
+        </div>
+      </div>
+    </div>
+    
+    <!-- 2. TARJETA DE CÓCTELES CON CAÑA PARAGUAYA -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <div id="carruselCocteles" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner rounded-top">
+            <div class="carousel-item active">
+              <img src="img/clericot.jpg" class="d-block w-100 object-fit-cover" style="height: 200px;" alt="Clericot paraguayo">
+            </div>
+            <div class="carousel-item">
+              <img src="img/Cócteldecañaymielnegra.jpg" class="d-block w-100 object-fit-cover" style="height: 200px;" alt="Cóctel de caña y miel negra">
+            </div>
+            <div class="carousel-item">
+              <img src="img/caipirinamburucuya.jpg" class="d-block w-100 object-fit-cover" style="height: 200px;" alt="Caipiriña de mburucuyá">
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carruselCocteles" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carruselCocteles" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+          </button>
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">🍹 Cócteles Guaraníes</h5>
+          <p>Clericot de frutas, trago de caña con miel negra y mburucuyá.</p>
+          <strong>Desde 10 €</strong>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. TARJETA DE PARA PICAR (MINUTAS PARAGUAYAS) -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <div id="carruselPicar" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner rounded-top">
+            <div class="carousel-item active">
+              <img src="img/chipa.jpg" class="d-block w-100 object-fit-cover" style="height: 200px;" alt="Chipa caliente">
+            </div>
+            <div class="carousel-item">
+              <img src="img/mbeju.jpg" class="d-block w-100 object-fit-cover" style="height: 200px;" alt="Mbeju con queso">
+            </div>
+            <div class="carousel-item">
+              <img src="img/sopaparaguaya.jpg" class="d-block w-100 object-fit-cover" style="height: 200px;" alt="Pastel mandi'o y sopa paraguaya">
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carruselPicar" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carruselPicar" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+          </button>
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">🧀 Minutas para picar</h5>
+          <p>Chipa recién horneada, mbeju, pastel mandi'o y sopa paraguaya.</p>
+          <strong>Desde 6 €</strong>
+        </div>
+      </div>
+    </div>
+
   </div>
- 
+
 </section>
 
 </main>
-<footer><div class="container"><p class="mb-0">La Última Copa </p></div></footer>
+<footer><div class="container"><div class="brand">La Última Copa</div><p class="mb-0">Nochevieja · 31 de diciembre </p></div></footer>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
